@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   cli:
-    uses: bookchaowalit/platform-ci-workflows/.github/workflows/ci-python.yml@87dc5e1c7e0416886a6371d5a101bb2ccba38edd # v1.1.1
+    uses: bookchaowalit/platform-ci-workflows/.github/workflows/ci-python.yml@fed89ab002af9e6ae3d4772f4c34c6c4c6d96c21 # v1.8.3
     with:
       python-version: "3.12" # requires-python >= 3.12; the previous CI ran 3.12
       # install-command auto: uv.lock -> uv sync --frozen --all-extras (mypy, ruff, pytest-cov from the test extra).
@@ -38,4 +38,4 @@ jobs:
         python -m pytest -q --cov
 
   security:
-    uses: bookchaowalit/platform-ci-workflows/.github/workflows/security.yml@493a7f5c322219e61245cf17f1fa34de2c35a22b # v1.6.6
+    uses: bookchaowalit/platform-ci-workflows/.github/workflows/security.yml@fed89ab002af9e6ae3d4772f4c34c6c4c6d96c21 # v1.8.3
